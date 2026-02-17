@@ -1,0 +1,2 @@
+{client_refs,[<<81,254,159,113,244,220,233,213,131,108,173,186,238,111,36,226>>]}.
+{index_module,rabbit_msg_store_ets_index}.
